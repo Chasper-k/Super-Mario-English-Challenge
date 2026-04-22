@@ -14,15 +14,17 @@ O jogador deve falar o nome da cor exibida na tela e ganha ou perde moedas confo
 
 ---
 
-## 📂 Estrutura do Projeto
-├── index.html        # Página principal
-├── css/
-│   └── style.css     # Estilos do jogo
-├── js/
-│   └── script.js     # Lógica do jogo
-└── assets/
-├── img/          # Imagens (Mario, caixa, moedas, etc.)
-└── audio/        # Sons (moeda, erro)
+## 📂 Estrutura do Projeto  
+
+├── index.html        # Página principal  
+├── css/  
+│   └── style.css     # Estilos do jogo  
+├── js/  
+│   └── script.js     # Lógica do jogo  
+└── assets/  
+├── img/          # Imagens (Mario, caixa, moedas, etc.)  
+└── audio/        # Sons (moeda, erro)  
+
 ---
 
 ## 🛠️ Tecnologias Utilizadas
